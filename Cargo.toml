@@ -1,0 +1,18 @@
+[package]
+name = "ara1911"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1911 Rice and Grains Guide - water ratios and resting guide, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1911"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1911"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
